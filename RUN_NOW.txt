@@ -1,0 +1,53 @@
+====================================================
+    CNN IMAGE CLASSIFICATION - RUN INSTRUCTIONS
+====================================================
+
+✅ DEPENDENCIES INSTALLED
+✅ SERVER READY TO USE
+
+🎯 TO USE THE APPLICATION:
+
+1. Open your web browser
+2. Go to:  http://localhost:5000
+3. Upload an image and click "Classify Image"
+4. View the results!
+
+
+====================================================
+    QUICK START METHODS
+====================================================
+
+OPTION 1: Double-click "run.bat" (Windows)
+
+OPTION 2: Run this command in PowerShell:
+    C:\Users\syedr\AppData\Local\Programs\Python\Python311\python.exe app.py
+
+
+====================================================
+    WHAT IT DOES
+====================================================
+
+Classifies images into 10 categories:
+- Airplane
+- Automobile  
+- Bird
+- Cat
+- Deer
+- Dog
+- Frog
+- Horse
+- Ship
+- Truck
+
+
+====================================================
+    STOP THE SERVER
+====================================================
+
+Press Ctrl+C in the terminal window
+
+
+====================================================
+
+For more information, see: README.md or HOW_TO_RUN.md
+
